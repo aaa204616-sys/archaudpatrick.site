@@ -27,7 +27,7 @@
         <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="0.8" android:layout_above="@+id/horizontal_recycler_view" android:layout_below="@+id/leftTop">
             <RelativeLayout android:id="@+id/drawing" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.5">
                 <FrameLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
-                    <com.kids.colorandshapesBenTen.drawing.DrawingPicture android:id="@+id/draw" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"/>
+                    <com.ABgames.MrDubstep.drawing.DrawingPicture android:id="@+id/draw" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"/>
                     <ImageView android:id="@+id/iv" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/spark"/>
                 </FrameLayout>
                 <androidx.drawerlayout.widget.DrawerLayout android:id="@+id/dr_layout_brush" android:layout_width="match_parent" android:layout_height="match_parent">

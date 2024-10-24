@@ -1,4 +1,4 @@
-package com.kids.colorandshapesBenTen;
+package com.ABgames.MrDubstep;
 
 import android.content.Context;
 
@@ -21,6 +21,6 @@ public class ExampleInstrumentedTest {
     public void useAppContext() {
         // Context of the app under test.
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
-        assertEquals("com.kids.colorandshapesBenTen", appContext.getPackageName());
+        assertEquals("com.ABgames.MrDubstep", appContext.getPackageName());
     }
 }
