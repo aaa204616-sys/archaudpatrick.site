@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@drawable/fish_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="0.2">
+        <View android:layout_gravity="top|left|center_vertical|center_horizontal|center" android:id="@+id/emiter_center_left" android:layout_width="1dp" android:layout_height="1dp" android:layout_marginLeft="50dp" android:layout_marginTop="-20dp"/>
+        <View android:layout_gravity="top|right|center_vertical|center_horizontal|center" android:id="@+id/emiter_center_right" android:layout_width="1dp" android:layout_height="1dp" android:layout_marginTop="-20dp" android:layout_marginRight="80dp"/>
+        <View android:layout_gravity="top|right|center_vertical|center_horizontal|center" android:id="@+id/emiter_top_right" android:layout_width="1dp" android:layout_height="1dp" android:layout_marginTop="-20dp" android:layout_marginRight="200dp"/>
+        <View android:layout_gravity="top|left|center_vertical|center_horizontal|center" android:id="@+id/emiter_top_left" android:layout_width="1dp" android:layout_height="1dp" android:layout_marginLeft="200dp" android:layout_marginTop="-20dp"/>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:gravity="left" android:layout_gravity="left" android:orientation="horizontal" android:id="@+id/llTop" android:padding="5dp" android:layout_width="match_parent" android:layout_height="@dimen/Textsize60">
+                <ImageView android:id="@+id/btnExit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5dp" android:layout_marginRight="5dp" android:src="@drawable/back" android:scaleType="fitXY" android:adjustViewBounds="true" android:layout_alignParentLeft="true"/>
+            </RelativeLayout>
+            <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                <RelativeLayout android:orientation="vertical" android:id="@+id/fish_rl" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_centerInParent="true">
+                    <ImageView android:layout_gravity="center" android:id="@+id/fish1" android:padding="10dp" android:layout_width="@dimen/Textsize190" android:layout_height="@dimen/Textsize150" android:src="@drawable/fish_blue_c" android:scaleType="centerInside" android:adjustViewBounds="true"/>
+                    <ImageView android:layout_gravity="center" android:id="@+id/fish2" android:padding="10dp" android:layout_width="@dimen/Textsize190" android:layout_height="@dimen/Textsize150" android:src="@drawable/fish_brown_c" android:scaleType="centerInside" android:adjustViewBounds="true" android:layout_below="@+id/fish1"/>
+                    <ImageView android:layout_gravity="center" android:id="@+id/fish3" android:padding="10dp" android:layout_width="@dimen/Textsize190" android:layout_height="@dimen/Textsize150" android:src="@drawable/fish_gray_c" android:scaleType="centerInside" android:adjustViewBounds="true" android:layout_below="@+id/fish2"/>
+                </RelativeLayout>
+                <LinearLayout android:orientation="vertical" android:id="@+id/color_rl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerInParent="true">
+                    <ImageView android:layout_gravity="center" android:id="@+id/color1" android:padding="10dp" android:layout_width="@dimen/Textsize100" android:layout_height="@dimen/Textsize100" android:src="@drawable/fish_blue_dot" android:scaleType="centerInside" android:adjustViewBounds="true"/>
+                    <ImageView android:layout_gravity="center" android:id="@+id/color2" android:padding="10dp" android:layout_width="@dimen/Textsize100" android:layout_height="@dimen/Textsize100" android:src="@drawable/fish_brown_dot" android:scaleType="centerInside" android:adjustViewBounds="true" android:layout_below="@+id/color1"/>
+                    <ImageView android:layout_gravity="center" android:id="@+id/color3" android:padding="10dp" android:layout_width="@dimen/Textsize100" android:layout_height="@dimen/Textsize100" android:src="@drawable/fish_green_dot" android:scaleType="centerInside" android:adjustViewBounds="true" android:layout_below="@+id/color2"/>
+                </LinearLayout>
+            </RelativeLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <FrameLayout android:gravity="center" android:id="@+id/adContainer" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>

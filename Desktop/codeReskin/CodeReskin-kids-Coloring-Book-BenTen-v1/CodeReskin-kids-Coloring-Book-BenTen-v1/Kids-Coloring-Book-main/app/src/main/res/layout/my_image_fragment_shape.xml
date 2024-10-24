@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:id="@+id/rlTop" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@+id/llMiddle" android:background="@drawable/gradient" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@+id/imageView1" android:padding="20dp" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/s_circle" android:adjustViewBounds="true" android:layout_weight="1" android:layout_centerInParent="true"/>
+        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@+id/imageView2" android:padding="20dp" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/white_clock" android:adjustViewBounds="true" android:layout_weight="1" android:layout_centerInParent="true"/>
+        <TextView android:textSize="@dimen/Textsize30" android:textStyle="bold" android:textColor="@color/imageNamecolor" android:gravity="bottom|center_vertical|center_horizontal|center" android:layout_gravity="center" android:id="@+id/tvAnimalName" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="10dp" android:text="TextView" android:layout_weight="1.5" android:layout_alignParentBottom="true" android:layout_centerInParent="true"/>
+    </LinearLayout>
+</RelativeLayout>

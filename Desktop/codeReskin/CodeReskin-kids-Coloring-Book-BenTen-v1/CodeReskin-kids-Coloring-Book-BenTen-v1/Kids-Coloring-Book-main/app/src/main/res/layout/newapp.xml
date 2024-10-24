@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/bgtransparent" android:paddingLeft="20dp" android:paddingTop="50dp" android:paddingRight="20dp" android:paddingBottom="50dp" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="bottom" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@+id/top_l1" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@+id/imageView" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/back1" android:adjustViewBounds="true"/>
+    </LinearLayout>
+    <LinearLayout android:gravity="top" android:layout_gravity="top" android:orientation="horizontal" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/top_l1">
+        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@+id/btnNever" android:paddingLeft="5dp" android:paddingRight="5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_never" android:adjustViewBounds="true" android:layout_weight="1.5"/>
+        <ImageView android:gravity="bottom" android:layout_gravity="bottom" android:id="@+id/btnYes" android:paddingLeft="5dp" android:paddingRight="5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_yes" android:adjustViewBounds="true" android:layout_weight="1"/>
+        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@+id/btnCancel" android:paddingLeft="5dp" android:paddingRight="5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_cancel" android:adjustViewBounds="true" android:layout_weight="1.5"/>
+    </LinearLayout>
+</RelativeLayout>

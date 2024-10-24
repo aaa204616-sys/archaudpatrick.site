@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@drawable/shapesbg" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="0.2">
+        <RelativeLayout android:gravity="left" android:layout_gravity="left" android:orientation="horizontal" android:id="@+id/llTop" android:padding="5dp" android:layout_width="match_parent" android:layout_height="@dimen/Textsize60">
+            <ImageView android:id="@+id/btnExit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5dp" android:layout_marginRight="5dp" android:src="@drawable/back" android:scaleType="fitXY" android:adjustViewBounds="true" android:layout_alignParentLeft="true"/>
+        </RelativeLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                <ImageView android:id="@+id/ivRect" android:layout_width="wrap_content" android:layout_height="@dimen/Textsize60" android:src="@drawable/s_rectangle" android:contentDescription="@string/app_name"/>
+                <TextView android:textSize="@dimen/Textsize25" android:textStyle="bold" android:textColor="@color/black1" android:id="@+id/tvRect" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rectangle"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                <ImageView android:id="@+id/ivCircle" android:layout_width="wrap_content" android:layout_height="@dimen/Textsize60" android:src="@drawable/s_circle" android:contentDescription="@string/app_name"/>
+                <TextView android:textSize="@dimen/Textsize25" android:textStyle="bold" android:textColor="@color/black1" android:id="@+id/tvCircle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/circle"/>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                <ImageView android:id="@+id/ivHexagone" android:layout_width="wrap_content" android:layout_height="@dimen/Textsize60" android:src="@drawable/s_hexagon" android:contentDescription="@string/app_name"/>
+                <TextView android:textSize="@dimen/Textsize25" android:textStyle="bold" android:textColor="@color/black1" android:id="@+id/tvHexagone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hexagone"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                <ImageView android:id="@+id/ivSquare" android:layout_width="wrap_content" android:layout_height="@dimen/Textsize60" android:src="@drawable/s_square" android:contentDescription="@string/app_name"/>
+                <TextView android:textSize="@dimen/Textsize25" android:textStyle="bold" android:textColor="@color/black1" android:id="@+id/tvSquare" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/square"/>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                <ImageView android:id="@+id/ivTriangle" android:layout_width="wrap_content" android:layout_height="@dimen/Textsize60" android:src="@drawable/s_triangle" android:contentDescription="@string/app_name"/>
+                <TextView android:textSize="@dimen/Textsize25" android:textStyle="bold" android:textColor="@color/black1" android:id="@+id/tvTriangle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/triangle"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                <ImageView android:id="@+id/ivHeart" android:layout_width="wrap_content" android:layout_height="@dimen/Textsize60" android:src="@drawable/s_heart" android:contentDescription="@string/app_name"/>
+                <TextView android:textSize="@dimen/Textsize25" android:textStyle="bold" android:textColor="@color/black1" android:id="@+id/tvHeart" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/heart"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                <ImageView android:id="@+id/ivOval" android:layout_width="wrap_content" android:layout_height="@dimen/Textsize60" android:src="@drawable/s_oval" android:contentDescription="@string/app_name"/>
+                <TextView android:textSize="@dimen/Textsize25" android:textStyle="bold" android:textColor="@color/black1" android:id="@+id/tvOval" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/oval"/>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                <ImageView android:id="@+id/ivPentagone" android:layout_width="wrap_content" android:layout_height="@dimen/Textsize60" android:src="@drawable/s_pentagon" android:contentDescription="@string/app_name"/>
+                <TextView android:textSize="@dimen/Textsize25" android:textStyle="bold" android:textColor="@color/black1" android:id="@+id/tvPentagone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pentagone"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                <ImageView android:id="@+id/ivStar" android:layout_width="wrap_content" android:layout_height="@dimen/Textsize60" android:src="@drawable/s_star" android:contentDescription="@string/app_name"/>
+                <TextView android:textSize="@dimen/Textsize25" android:textStyle="bold" android:textColor="@color/black1" android:id="@+id/tvStar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/star"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                <ImageView android:id="@+id/ivDiamond" android:layout_width="wrap_content" android:layout_height="@dimen/Textsize60" android:src="@drawable/s_diamond" android:contentDescription="@string/app_name"/>
+                <TextView android:textSize="@dimen/Textsize25" android:textStyle="bold" android:textColor="@color/black1" android:id="@+id/tvDiamond" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/diamond"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout android:gravity="center" android:id="@+id/adContainer" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>

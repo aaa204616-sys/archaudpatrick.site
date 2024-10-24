@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/top_frame" android:background="@drawable/mainbg" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="6dp" android:paddingRight="6dp" android:paddingBottom="10dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:gravity="left" android:layout_gravity="left" android:orientation="horizontal" android:id="@+id/llTop" android:padding="5dp" android:layout_width="match_parent" android:layout_height="@dimen/Textsize60">
+            <ImageView android:id="@+id/btnExit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5dp" android:layout_marginRight="5dp" android:src="@drawable/back" android:scaleType="fitXY" android:adjustViewBounds="true" android:layout_alignParentLeft="true"/>
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@+id/llMiddle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1">
+            <LinearLayout android:orientation="horizontal" android:id="@+id/row1" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                <ImageView android:id="@+id/ivGame1" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="6dp" android:layout_marginTop="6dp" android:layout_marginRight="3dp" android:layout_marginBottom="3dp" android:src="@drawable/submenu1" android:scaleType="fitXY" android:adjustViewBounds="true" android:layout_weight="1"/>
+                <ImageView android:id="@+id/ivGame2" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="3dp" android:layout_marginTop="6dp" android:layout_marginRight="3dp" android:layout_marginBottom="3dp" android:src="@drawable/submenu2" android:scaleType="fitXY" android:adjustViewBounds="true" android:layout_weight="1"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@+id/row2" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                <FrameLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                    <ImageView android:id="@+id/ivGame3" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="3dp" android:layout_marginTop="6dp" android:layout_marginRight="6dp" android:layout_marginBottom="3dp" android:src="@drawable/submenu3" android:scaleType="fitXY" android:adjustViewBounds="true"/>
+                    <ImageView android:layout_gravity="center" android:id="@+id/lock3" android:background="@drawable/unlock_sm" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerInside" android:adjustViewBounds="true"/>
+                </FrameLayout>
+                <FrameLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                    <ImageView android:id="@+id/ivGame4" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="6dp" android:layout_marginTop="6dp" android:layout_marginRight="3dp" android:layout_marginBottom="3dp" android:src="@drawable/submenu4" android:scaleType="fitXY" android:adjustViewBounds="true"/>
+                    <ImageView android:layout_gravity="center" android:id="@+id/lock4" android:background="@drawable/unlock_sm" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerInside" android:adjustViewBounds="true"/>
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@+id/row3" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                <FrameLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                    <ImageView android:id="@+id/ivGame5" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="3dp" android:layout_marginTop="6dp" android:layout_marginRight="3dp" android:layout_marginBottom="3dp" android:src="@drawable/submenu5" android:scaleType="fitXY" android:adjustViewBounds="true"/>
+                    <ImageView android:layout_gravity="center" android:id="@+id/lock5" android:background="@drawable/unlock_sm" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerInside" android:adjustViewBounds="true"/>
+                </FrameLayout>
+                <FrameLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                    <ImageView android:id="@+id/ivGame6" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="3dp" android:layout_marginTop="6dp" android:layout_marginRight="6dp" android:layout_marginBottom="3dp" android:src="@drawable/submenu6" android:scaleType="fitXY" android:adjustViewBounds="true"/>
+                    <ImageView android:layout_gravity="center" android:id="@+id/lock6" android:background="@drawable/unlock_sm" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerInside" android:adjustViewBounds="true"/>
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@+id/row4" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                <ImageView android:id="@+id/ivGame7" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="6dp" android:layout_marginTop="6dp" android:layout_marginRight="3dp" android:layout_marginBottom="6dp" android:src="@drawable/submenu7" android:scaleType="fitXY" android:adjustViewBounds="true" android:layout_weight="1"/>
+                <ImageView android:id="@+id/ivGame8" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="3dp" android:layout_marginTop="6dp" android:layout_marginRight="6dp" android:layout_marginBottom="6dp" android:src="@drawable/submenu8" android:scaleType="fitXY" android:adjustViewBounds="true" android:layout_weight="1"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

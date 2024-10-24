@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@drawable/shape_monster_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="0.2">
+        <RelativeLayout android:gravity="left" android:layout_gravity="left" android:orientation="horizontal" android:id="@+id/llTop" android:padding="5dp" android:layout_width="match_parent" android:layout_height="@dimen/Textsize60">
+            <ImageView android:id="@+id/btnExit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5dp" android:layout_marginRight="5dp" android:src="@drawable/back" android:scaleType="fitXY" android:adjustViewBounds="true" android:layout_alignParentLeft="true"/>
+        </RelativeLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+            <ImageView android:id="@+id/monster_top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/monstercircle1"/> /&gt; 
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:padding="10dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="3">
+            <ImageView android:id="@+id/shape1" android:padding="5dp" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/s_circle" android:layout_weight="1"/> /&gt; 
+            <ImageView android:id="@+id/shape2" android:padding="5dp" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/s_diamond" android:layout_weight="1"/> /&gt; 
+            <ImageView android:id="@+id/shape3" android:padding="5dp" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/s_heart" android:layout_weight="1"/> /&gt; 
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout android:gravity="center" android:id="@+id/adContainer" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>

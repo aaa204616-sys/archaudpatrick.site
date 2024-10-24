@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="0.2">
+        <View android:layout_gravity="top|center_vertical|center_horizontal|center" android:id="@+id/emiter_center_left" android:layout_width="1dp" android:layout_height="1dp" android:layout_marginLeft="80dp" android:layout_marginTop="-20dp"/>
+        <View android:layout_gravity="top|center_vertical|center_horizontal|center" android:id="@+id/emiter_center_right" android:layout_width="1dp" android:layout_height="1dp" android:layout_marginTop="-20dp" android:layout_marginRight="80dp"/>
+        <View android:layout_gravity="top|center_vertical|center_horizontal|center" android:id="@+id/emiter_top_right" android:layout_width="1dp" android:layout_height="1dp" android:layout_marginTop="-20dp" android:layout_marginRight="20dp"/>
+        <View android:layout_gravity="top|center_vertical|center_horizontal|center" android:id="@+id/emiter_top_left" android:layout_width="1dp" android:layout_height="1dp" android:layout_marginLeft="20dp" android:layout_marginTop="-20dp"/>
+        <LinearLayout android:orientation="vertical" android:id="@+id/lltop" android:background="@drawable/almirahbg" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                <RelativeLayout android:gravity="left" android:layout_gravity="left" android:orientation="horizontal" android:id="@+id/llTop" android:padding="5dp" android:layout_width="match_parent" android:layout_height="@dimen/Textsize60">
+                    <ImageView android:id="@+id/btnExit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5dp" android:layout_marginRight="5dp" android:src="@drawable/back" android:scaleType="fitXY" android:adjustViewBounds="true" android:layout_alignParentLeft="true"/>
+                </RelativeLayout>
+                <LinearLayout android:gravity="top" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="20dp" android:layout_weight="1">
+                    <RelativeLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@+id/rl1" android:background="@color/red" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:background="@drawable/almirah1" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="25dp" android:layout_weight="1">
+                                <ImageView android:id="@+id/image1" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginRight="5dp" android:src="@drawable/red_car" android:layout_weight="1"/>
+                                <ImageView android:id="@+id/image2" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="5dp" android:layout_marginRight="5dp" android:src="@drawable/red_firetruck" android:layout_weight="1"/>
+                                <ImageView android:id="@+id/image3" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="5dp" android:src="@drawable/red_apple" android:layout_weight="1"/>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </RelativeLayout>
+                    <RelativeLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@+id/rl2" android:background="@color/green" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:background="@drawable/almirah2" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="25dp" android:layout_weight="1">
+                                <ImageView android:id="@+id/image4" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginRight="5dp" android:src="@drawable/green_balloon" android:layout_weight="1"/>
+                                <ImageView android:id="@+id/image5" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="5dp" android:layout_marginRight="5dp" android:src="@drawable/green_book" android:layout_weight="1"/>
+                                <ImageView android:id="@+id/image6" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="5dp" android:src="@drawable/green_capsicum" android:layout_weight="1"/>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </RelativeLayout>
+                    <RelativeLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@+id/rl3" android:background="@color/blue" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:background="@drawable/almirah3" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="25dp" android:layout_weight="1">
+                                <ImageView android:id="@+id/image7" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginRight="5dp" android:src="@drawable/blue_bird" android:layout_weight="1"/>
+                                <ImageView android:id="@+id/image8" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="5dp" android:layout_marginRight="5dp" android:src="@drawable/blue_cup" android:layout_weight="1"/>
+                                <ImageView android:id="@+id/image9" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="5dp" android:src="@drawable/blue_dolphin" android:layout_weight="1"/>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </RelativeLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="bottom|center_vertical|center_horizontal|center" android:layout_gravity="bottom|center_vertical|center_horizontal|center" android:orientation="vertical" android:id="@+id/bottomlinear" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="2.5">
+                    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1">
+                        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@+id/imagebin_food" android:paddingTop="10dp" android:paddingBottom="10dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/back" android:layout_weight="1"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <FrameLayout android:gravity="center" android:id="@+id/adContainer" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>

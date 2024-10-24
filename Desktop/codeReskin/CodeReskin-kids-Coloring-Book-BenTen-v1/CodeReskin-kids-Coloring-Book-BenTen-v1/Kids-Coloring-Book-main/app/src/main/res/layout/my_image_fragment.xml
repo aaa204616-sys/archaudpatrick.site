@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:id="@+id/rlTop" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@+id/llMiddle" android:background="@drawable/gradient" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@+id/imageView1" android:padding="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/red_car" android:adjustViewBounds="true" android:layout_weight="9" android:layout_centerInParent="true"/>
+        <TextView android:textSize="@dimen/Textsize30" android:textStyle="bold" android:textColor="@color/imageNamecolor" android:gravity="bottom" android:layout_gravity="center" android:id="@+id/tvAnimalName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TextView" android:layout_weight="1" android:layout_alignParentBottom="true" android:layout_centerInParent="true"/>
+    </LinearLayout>
+</RelativeLayout>

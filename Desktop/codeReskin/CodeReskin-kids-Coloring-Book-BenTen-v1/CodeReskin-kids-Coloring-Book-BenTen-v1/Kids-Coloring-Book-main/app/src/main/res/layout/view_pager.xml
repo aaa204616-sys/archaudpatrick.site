@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:id="@+id/rlTop" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RelativeLayout android:orientation="vertical" android:id="@+id/rlTopTexture" android:background="@drawable/patterncircle" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="0.2">
+        <RelativeLayout android:orientation="horizontal" android:id="@+id/llTop" android:padding="5dp" android:layout_width="match_parent" android:layout_height="@dimen/Textsize60" android:layout_alignParentTop="true">
+            <ImageView android:id="@+id/btnHome" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/back" android:scaleType="centerInside" android:adjustViewBounds="true" android:layout_alignParentLeft="true"/>
+        </RelativeLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@+id/llControls" android:background="@drawable/base_gradient1" android:padding="5dp" android:layout_width="match_parent" android:layout_height="@dimen/Textsize90" android:layout_alignParentBottom="true">
+            <ImageView android:id="@+id/btnLeft" android:padding="10dp" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/btn_arrow" android:scaleType="centerInside" android:adjustViewBounds="true" android:layout_weight="1" android:layout_alignParentLeft="true" android:scaleX="-1"/>
+            <ImageView android:id="@+id/btnQuiz" android:padding="5dp" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/btn_quiz" android:scaleType="centerInside" android:layout_weight="1" android:layout_toLeftOf="@+id/btnPlay" android:layout_toRightOf="@+id/btnLeft"/>
+            <ImageView android:id="@+id/btnPlay" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/play" android:layout_weight="1" android:layout_centerInParent="true"/>
+            <ImageView android:id="@+id/btnMatch" android:padding="5dp" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/btn_match" android:scaleType="centerInside" android:layout_weight="1" android:layout_toLeftOf="@+id/btnRight" android:layout_toRightOf="@+id/btnPlay"/>
+            <ImageView android:id="@+id/btnRight" android:padding="10dp" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/btn_arrow" android:scaleType="centerInside" android:adjustViewBounds="true" android:layout_weight="1" android:layout_alignParentRight="true"/>
+        </LinearLayout>
+        <androidx.viewpager2.widget.ViewPager2 android:id="@+id/pager" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@+id/llControls" android:layout_below="@+id/llTop"/>
+    </RelativeLayout>
+    <FrameLayout android:gravity="center" android:id="@+id/adContainer" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@color/white" android:layout_width="300dp" android:layout_height="350dp">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="0.2">
+        <TextView android:textSize="21sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@+id/title" android:background="@color/color4" android:padding="3dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/welocome" android:textAlignment="center"/>
+        <TextView android:textSize="14sp" android:textColor="@color/transparent_black" android:id="@+id/desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="30dp" android:layout_marginTop="10dp" android:layout_marginRight="30dp" android:text="@string/welcome_message"/>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="14sp" android:textColor="@color/transparent_black" android:id="@+id/link" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30dp" android:layout_marginRight="2dp"/>
+            <TextView android:textSize="14sp" android:textColorLink="@color/colorPrimaryDark" android:id="@+id/link1" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/welcome_message2"/>
+        </LinearLayout>
+        <TextView android:textSize="14sp" android:textColor="@color/transparent_black" android:gravity="center" android:id="@+id/desc1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="30dp" android:layout_marginTop="25dp" android:layout_marginRight="30dp" android:text="@string/welcome_message3"/>
+    </LinearLayout>
+    <ImageView android:id="@+id/dialogbtn_yes" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="75dp" android:layout_marginRight="75dp" android:layout_marginBottom="17dp" android:src="@drawable/btn_yes" android:layout_weight="0.8"/>
+</LinearLayout>

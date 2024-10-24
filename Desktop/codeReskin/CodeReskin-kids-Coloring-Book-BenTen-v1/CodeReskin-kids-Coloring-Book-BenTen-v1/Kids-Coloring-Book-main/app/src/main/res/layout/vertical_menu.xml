@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent">
+    <RelativeLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent">
+        <ImageView android:id="@+id/imageview" android:tag="patt_4" android:padding="5dp" android:layout_width="@dimen/Textsize60" android:layout_height="@dimen/Textsize60" android:src="@drawable/c2_orange2" android:layout_alignParentLeft="true" android:layout_alignParentTop="true"/>
+        <ImageView android:id="@+id/imageviewTick" android:padding="5dp" android:visibility="invisible" android:layout_width="@dimen/Textsize60" android:layout_height="@dimen/Textsize60" android:src="@drawable/tick" android:layout_centerInParent="true" android:layout_centerVertical="true"/>
+    </RelativeLayout>
+</LinearLayout>

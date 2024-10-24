@@ -1,0 +1,4 @@
+rootProject.name = "Kids Coloring Book"
+include ':app'
+include ':app', ':multiads'
+

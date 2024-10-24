@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:id="@+id/topll" android:background="@color/iColor" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="left" android:id="@+id/back" android:layout_width="@dimen/Textsize190" android:layout_height="@dimen/Textsize50" android:src="@drawable/back" android:scaleType="centerInside" android:layout_weight="1"/>
+        <ImageView android:id="@+id/youtube" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="@dimen/Textsize60" android:layout_weight="1" android:layout_centerInParent="true"/>
+        <ImageView android:layout_gravity="right" android:id="@+id/facebook" android:visibility="invisible" android:layout_width="@dimen/Textsize190" android:layout_height="@dimen/Textsize50" android:src="@drawable/facebook" android:scaleType="centerInside" android:layout_weight="1"/>
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:gravity="center" android:id="@+id/grid_view" android:layout_width="match_parent" android:layout_height="match_parent"/>
+</LinearLayout>

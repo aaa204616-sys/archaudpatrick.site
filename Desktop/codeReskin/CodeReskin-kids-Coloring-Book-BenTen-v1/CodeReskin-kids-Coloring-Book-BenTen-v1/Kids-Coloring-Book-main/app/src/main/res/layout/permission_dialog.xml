@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:id="@+id/parent" android:background="@color/white" android:layout_width="350dp" android:layout_height="400dp">
+    <LinearLayout android:orientation="vertical" android:id="@+id/lay_tnc" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="0.2">
+            <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <TextView android:textSize="@dimen/Textsize25" android:textStyle="bold" android:textColor="@color/sColor" android:gravity="center" android:id="@+id/title" android:background="@color/iColor" android:padding="@dimen/Textsize3a" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/Textsize10" android:layout_marginTop="@dimen/Textsize10" android:layout_marginRight="@dimen/Textsize10" android:text="@string/welocome" android:textAlignment="center"/>
+                    <TextView android:textSize="@dimen/Textsize20" android:textColor="@color/black1" android:id="@+id/desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20dp" android:layout_marginTop="10dp" android:layout_marginRight="20dp" android:text="@string/welcome_message"/>
+                    <TextView android:textSize="@dimen/Textsize20" android:textColorLink="@color/blue1" android:id="@+id/link1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20dp" android:text="@string/welcome_message2"/>
+                    <TextView android:textSize="@dimen/Textsize25" android:textColor="@color/black1" android:id="@+id/desc1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="30dp" android:layout_marginTop="15dp" android:layout_marginRight="30dp" android:text="@string/welcome_message3" android:textAlignment="center"/>
+                </LinearLayout>
+            </ScrollView>
+        </LinearLayout>
+        <Button android:textSize="@dimen/Textsize30" android:textStyle="bold" android:textColor="@color/white" android:id="@+id/dialogbtn_next" android:background="@color/color4" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="75dp" android:layout_marginRight="75dp" android:layout_marginBottom="13dp" android:text="@string/next" android:layout_weight="0.8"/>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@+id/lay_permissions" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="0.2">
+            <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+                <TextView android:textSize="@dimen/Textsize25" android:textColor="@color/black1" android:gravity="start" android:id="@+id/msg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20dp" android:layout_marginTop="20dp" android:layout_marginRight="20dp" android:text="@string/msg_save_picture"/>
+            </ScrollView>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/Textsize20" android:layout_marginRight="@dimen/Textsize20" android:layout_weight="0.8">
+            <Button android:textSize="@dimen/Textsize25" android:textStyle="bold" android:textColor="@color/white" android:id="@+id/dialogbtn_close" android:background="@color/color4" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginRight="@dimen/Textsize5" android:layout_marginBottom="13dp" android:text="@string/close" android:layout_weight="1" android:textAllCaps="false"/>
+            <Button android:textSize="@dimen/Textsize25" android:textStyle="bold" android:textColor="@color/white" android:id="@+id/dialogbtn_retry" android:background="@color/color4" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/Textsize5" android:layout_marginBottom="13dp" android:text="@string/Retry" android:layout_weight="1" android:textAllCaps="false"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

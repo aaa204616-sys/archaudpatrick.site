@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<defaultsMap xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <entry>
+        <key>moreapps_link
+        </key>
+        <value>market://details?id=com.gamesforkids.coloring.princess
+        </value>
+    </entry>
+</defaultsMap>

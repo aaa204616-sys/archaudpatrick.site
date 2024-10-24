@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@color/pShadowColor" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="3.3">
+        <ImageView android:layout_gravity="left" android:id="@+id/back" android:layout_width="wrap_content" android:layout_height="@dimen/Textsize50" android:src="@drawable/back" android:scaleType="centerInside" android:adjustViewBounds="true" android:layout_alignParentLeft="true"/>
+        <ImageView android:layout_gravity="top|center_vertical|center_horizontal|center" android:id="@+id/textTite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/Textsize90" android:layout_marginRight="@dimen/Textsize90" android:src="@drawable/sharetext" android:scaleType="centerInside" android:adjustViewBounds="true" android:layout_centerInParent="true"/>
+    </RelativeLayout>
+    <ImageView android:id="@+id/iv_urart" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="@dimen/Textsize20" android:src="@drawable/bitmap12" android:layout_weight="1"/>
+    <ImageView android:layout_gravity="center" android:id="@+id/share_btn" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginBottom="@dimen/Textsize20" android:src="@drawable/mainmenusub4" android:layout_weight="3"/>
+</LinearLayout>

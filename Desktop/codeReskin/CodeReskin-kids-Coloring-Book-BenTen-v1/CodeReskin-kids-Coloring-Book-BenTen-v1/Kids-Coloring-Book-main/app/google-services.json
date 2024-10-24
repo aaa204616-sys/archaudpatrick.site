@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "64709569798",
+    "project_id": "com-kids-colorandshapesbenten",
+    "storage_bucket": "com-kids-colorandshapesbenten.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:64709569798:android:7b9ed3a1cc9a6ddaeb8287",
+        "android_client_info": {
+          "package_name": "com.kids.colorandshapesBenTen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGC0iclN6B0uIYhiW8VIRizzelBgNp9kM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
