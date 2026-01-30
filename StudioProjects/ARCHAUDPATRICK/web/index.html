@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doctor Demand & Follow-Up</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Doctor Dashboard</h1>
+        <p>Demand tracking and patient follow-up</p>
+      </div>
+      <div class="quick-actions">
+        <button class="primary">New demand</button>
+        <button class="ghost">Schedule follow-up</button>
+      </div>
+    </header>
+
+    <section class="metrics">
+      <div class="metric">
+        <span class="value">6</span>
+        <span class="label">New demands</span>
+      </div>
+      <div class="metric">
+        <span class="value">3</span>
+        <span class="label">Follow-ups today</span>
+      </div>
+      <div class="metric">
+        <span class="value">2</span>
+        <span class="label">Critical patients</span>
+      </div>
+    </section>
+
+    <section class="search">
+      <input type="text" placeholder="Search patient, demand, or follow-up" />
+    </section>
+
+    <main class="grid">
+      <section>
+        <div class="section-header">
+          <h2>Demand queue</h2>
+          <p>Track incoming requests and triage priority</p>
+        </div>
+        <div id="demands" class="card-stack"></div>
+      </section>
+      <section>
+        <div class="section-header">
+          <h2>Patient follow-up</h2>
+          <p>Monitor care plans and next appointments</p>
+        </div>
+        <div id="followups" class="card-stack"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
